@@ -30,7 +30,14 @@ install(DIRECTORY
   urdf
   meshes
   config
+  script
   DESTINATION share/${PROJECT_NAME}
 )
+
+install(PROGRAMS
+  script/turning_marker_detector.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
 
 ament_package()
